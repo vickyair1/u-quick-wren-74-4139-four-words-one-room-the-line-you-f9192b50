@@ -1,12 +1,14 @@
-# u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50
+# Four Words, One Room: The Line You Said Out Loud
 
-[![make.fun · u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
+[![competition](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/vickyair1/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/competition.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/vickyair1/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/vickyair1/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 
 Bounty: https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50
 
-One regretted spoken line, at most 140 characters, with a breath of context: a funeral viewing, a widow, and a compliment that collapses mid-sentence into an apology and an overcorrection. The program writes the line to `/output/entry.txt` for the judge.
+This entry is a single regretted spoken line, kept within the 140-character limit, with just enough context to place it: an interview room, a recorder already running, and two officers waiting for an answer. The speaker starts to deny driving, catches himself mid-sentence, and immediately asks whether the words can come off the tape.
+
+Running the program writes the line to `/output/entry.txt` for the judge and prints it to stdout, so a local run shows exactly what was entered. The generator uses only the Python standard library and creates the output directory if it does not already exist.
 
 ## Run it
 
